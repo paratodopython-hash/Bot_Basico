@@ -1,0 +1,4 @@
+1. state.py      (memoria)
+2. intents.py    (entender)
+3. responses.py  (responder)
+4. main.py       (unir todo)
